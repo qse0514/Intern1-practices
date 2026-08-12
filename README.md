@@ -25,22 +25,15 @@ refs + timers       dynamic nested forms     Ant Design surface        vanilla J
 
 | Project | Stack | What it covers |
 | --- | --- | --- |
-| [`notes-app`](./notes-app) | Express 5 + MySQL + React | Full CRUD REST API in a controller/service/validator/middleware layout, with pagination, search, sorting, parameterised queries and a central error handler. Has its own [`API.md`](./notes-app/backend/API.md). |
-| [`my-form-app`](./my-form-app) | React + Vite + Ant Design | The most involved frontend one: a 3-step form wizard with a dynamic `Form.List`, province→city cascading selects driven by `Form.useWatch`, and `Form.useFormInstance` to reach the parent form from a child row. |
-| [`ai-chat-demo`](./ai-chat-demo) | React + Vite + Ant Design | Chat interface over a mocked async reply (`setTimeout`, echoes your message back). Practises async state — loading spinner, error banner, immutable message-list updates. |
+| [`counter`](./counter) | React + Vite | `useState` with a lazy initialiser reading `localStorage`, and `useEffect` persisting on change. |
 | [`typewriter-demo`](./typewriter-demo) | React + Vite | Character-by-character text animation using `setInterval`, with the timer ID held in a `useRef` and cleared before restarting so repeat clicks can't stack timers. |
+| [`vite-taskmanager`](./vite-taskmanager) | React + Vite | Todo list where each add/delete also fires a real request at JSONPlaceholder — first taste of async CRUD and optimistic-ish local state. |
+| [`react-query-demo`](./react-query-demo) | React + TanStack Query | The same fetching problem handled by `useQuery`/mutations instead of hand-rolled `useEffect`, for contrast. |
+| [`ai-chat-demo`](./ai-chat-demo) | React + Vite + Ant Design | Chat interface over a mocked async reply (`setTimeout`, echoes your message back). Practises async state — loading spinner, error banner, immutable message-list updates. |
+| [`my-form-app`](./my-form-app) | React + Vite + Ant Design | The most involved frontend one: a 3-step form wizard with a dynamic `Form.List`, province→city cascading selects driven by `Form.useWatch`, and `Form.useFormInstance` to reach the parent form from a child row. |
+| [`antd-crud-table`](./antd-crud-table) | CRA + Ant Design + Tailwind | A player-list CRUD admin: `Table` with add-`Form`, `Modal` view, `Drawer` edit and `Popconfirm` delete, plus `Tabs` (list / card / loading views), `Spin`/`Skeleton` demos and React Testing Library setup. |
+| [`notes-app`](./notes-app) | Express 5 + MySQL + React | Full CRUD REST API in a controller/service/validator/middleware layout, with pagination, search, sorting, parameterised queries and a central error handler. Has its own [`API.md`](./notes-app/backend/API.md). |
 | [`calorie-calculator`](./calorie-calculator) | Single HTML file | No build step, no framework. Estimates calories by calling the Google Gemini API. You paste your own API key into the page at runtime — it's never stored or committed. |
-
-### `taobao-practice/`
-
-Smaller drills from earlier on:
-
-| Project | Stack | What it covers |
-| --- | --- | --- |
-| [`counter`](./taobao-practice/counter) | React + Vite | `useState` with a lazy initialiser reading `localStorage`, and `useEffect` persisting on change. |
-| [`vite-taskmanager`](./taobao-practice/vite-taskmanager) | React + Vite | Todo list where each add/delete also fires a real request at JSONPlaceholder — first taste of async CRUD and optimistic-ish local state. |
-| [`react-query-demo`](./taobao-practice/react-query-demo) | React + TanStack Query | The same fetching problem handled by `useQuery`/mutations instead of hand-rolled `useEffect`, for contrast. |
-| [`antd-crud-table`](./taobao-practice/antd-crud-table) | CRA + Ant Design + Tailwind | A player-list CRUD admin: `Table` with add-`Form`, `Modal` view, `Drawer` edit and `Popconfirm` delete, plus `Tabs` (list / card / loading views), `Spin`/`Skeleton` demos and React Testing Library setup. |
 
 ## Running them
 
