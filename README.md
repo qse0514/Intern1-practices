@@ -16,7 +16,7 @@ useState,           lists + real HTTP        server state via         layered RE
 localStorage,       calls, derived state     TanStack Query           + MySQL + frontend
 useEffect
 
-typewriter-demo     my-form-app              smartshot-practice       calorie-calculator
+typewriter-demo     my-form-app              antd-crud-table          calorie-calculator
 refs + timers       dynamic nested forms     Ant Design surface        vanilla JS + LLM API
                     cascading selects        area, testing
 ```
@@ -40,7 +40,7 @@ Smaller drills from earlier on:
 | [`counter`](./taobao-practice/counter) | React + Vite | `useState` with a lazy initialiser reading `localStorage`, and `useEffect` persisting on change. |
 | [`vite-taskmanager`](./taobao-practice/vite-taskmanager) | React + Vite | Todo list where each add/delete also fires a real request at JSONPlaceholder — first taste of async CRUD and optimistic-ish local state. |
 | [`react-query-demo`](./taobao-practice/react-query-demo) | React + TanStack Query | The same fetching problem handled by `useQuery`/mutations instead of hand-rolled `useEffect`, for contrast. |
-| [`smartshot-practice`](./taobao-practice/smartshot-practice) | CRA + Ant Design + Tailwind | Ant Design component surface area — `Table`, `Modal`, `Drawer`, `Popconfirm`, `Skeleton`, `message` — plus React Testing Library setup. |
+| [`antd-crud-table`](./taobao-practice/antd-crud-table) | CRA + Ant Design + Tailwind | A player-list CRUD admin: `Table` with add-`Form`, `Modal` view, `Drawer` edit and `Popconfirm` delete, plus `Tabs` (list / card / loading views), `Spin`/`Skeleton` demos and React Testing Library setup. |
 
 ## Running them
 
@@ -52,7 +52,7 @@ npm install
 npm run dev          # http://localhost:5173
 ```
 
-`smartshot-practice` is Create React App, so it uses `npm start` instead.
+`antd-crud-table` is Create React App, so it uses `npm start` instead.
 
 `calorie-calculator` needs no install — open the `.html` file in a browser. Bring your own
 [Gemini API key](https://aistudio.google.com/apikey); it's entered in the page and never leaves
@@ -106,5 +106,5 @@ and `order`.
   Database credentials are read from environment variables only; nothing sensitive is committed.
 - [`.npmrc`](./.npmrc) pins installs to the public npm registry so lockfiles stay portable.
 - These are learning exercises, not production code. Expect rough edges: `any` in a couple of
-  places, no test coverage outside `smartshot-practice`, and mocked data where a real backend
+  places, no test coverage outside `antd-crud-table`, and mocked data where a real backend
   would otherwise be needed.
